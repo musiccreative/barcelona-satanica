@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barcelona Satanica | Mapa Esoterico Verificable</title>
+  <meta
+    name="description"
+    content="Mapa esoterico de Barcelona con lugares reales, coordenadas verificadas y fuentes trazables por punto."
+  />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>Barcelona Satanica</h1>
+      <p>Mapa esoterico sobre lugares reales con trazabilidad de fuentes.</p>
+    </div>
+    <div class="header-meta" id="dataset-status">Cargando dataset...</div>
+  </header>
+
+  <main class="layout">
+    <section class="map-panel" aria-label="Mapa de lugares">
+      <div id="map"></div>
+    </section>
+
+    <aside id="sidebar" aria-label="Listado y filtros">
+      <div class="controls">
+        <label class="control-label" for="search-input">Buscar</label>
+        <input id="search-input" type="search" placeholder="Nombre, zona o palabra clave" />
+
+        <label class="control-label" for="verification-filter">Verificacion</label>
+        <select id="verification-filter">
+          <option value="all">Todas</option>
+          <option value="alta">Alta</option>
+          <option value="media">Media</option>
+        </select>
+
+        <label class="control-label" for="category-filter">Categoria</label>
+        <select id="category-filter">
+          <option value="all">Todas</option>
+        </select>
+
+        <label class="control-label" for="element-filter">Elemento</label>
+        <select id="element-filter">
+          <option value="all">Todos</option>
+          <option value="tierra">Tierra</option>
+          <option value="agua">Agua</option>
+          <option value="aire">Aire</option>
+          <option value="fuego">Fuego</option>
+          <option value="eter">Eter</option>
+        </select>
+
+        <label class="control-label" for="intention-filter">Intencion</label>
+        <select id="intention-filter">
+          <option value="claridad">Claridad</option>
+          <option value="proteccion">Proteccion</option>
+          <option value="duelo">Duelo</option>
+          <option value="creatividad">Creatividad</option>
+          <option value="corte">Corte</option>
+          <option value="apertura">Apertura</option>
+        </select>
+      </div>
+
+      <section id="context-panel" class="context-panel" aria-live="polite">
+        <p class="ritual-empty">Cargando contexto magicko (geofence, luna y clima)...</p>
+      </section>
+
+      <section class="planetary-panel" aria-label="Horas planetarias reales">
+        <h3>Horas Planetarias Reales</h3>
+        <div id="planetary-output" class="planetary-output"></div>
+      </section>
+
+      <section class="prediction-panel" aria-label="Alertas predictivas">
+        <h3>Alertas Predictivas</h3>
+        <div id="prediction-output" class="prediction-output"></div>
+      </section>
+
+      <section class="heatmap-panel" aria-label="Mapa de potencia en vivo">
+        <h3>Potencia en Vivo</h3>
+        <button id="heatmap-toggle-btn" type="button">Alternar Heatmap</button>
+        <div id="heatmap-output" class="heatmap-output"></div>
+      </section>
+
+      <section class="gps-panel" aria-label="Modo campo GPS">
+        <h3>Modo Campo GPS</h3>
+        <div class="route-actions">
+          <button id="gps-start-btn" type="button">Iniciar Seguimiento</button>
+          <button id="gps-stop-btn" type="button">Detener</button>
+        </div>
+        <button id="gps-clear-btn" type="button">Limpiar Traza</button>
+        <div id="gps-output" class="gps-output"></div>
+      </section>
+
+      <section class="astro-panel" aria-label="Astronomia abierta">
+        <h3>Astronomia Abierta (APIs)</h3>
+        <div id="astro-output" class="astro-output"></div>
+      </section>
+
+      <section class="compass-panel" aria-label="Brujula magicka de elementos">
+        <h3>Brujula Magicka</h3>
+        <div class="route-actions">
+          <button id="sensor-start-btn" type="button">Activar Sensores</button>
+          <button id="sensor-stop-btn" type="button">Detener</button>
+        </div>
+        <div id="compass-output" class="compass-output"></div>
+      </section>
+
+      <section class="ar-panel" aria-label="Modo AR ritual">
+        <h3>Modo AR Ritual</h3>
+        <label class="control-label" for="ar-target-select">Nodo objetivo</label>
+        <select id="ar-target-select"></select>
+        <div class="route-actions">
+          <button id="ar-start-btn" type="button">Activar Camara</button>
+          <button id="ar-stop-btn" type="button">Detener AR</button>
+        </div>
+        <div id="ar-output" class="ar-output"></div>
+      </section>
+
+      <section class="ceremony-panel" aria-label="Modo ceremonia">
+        <h3>Modo Ceremonia</h3>
+        <label class="control-label" for="ceremony-duration">Duracion</label>
+        <select id="ceremony-duration">
+          <option value="5">5 min</option>
+          <option value="10" selected>10 min</option>
+          <option value="15">15 min</option>
+          <option value="21">21 min</option>
+        </select>
+        <div class="route-actions">
+          <button id="ceremony-start-btn" type="button">Iniciar</button>
+          <button id="ceremony-pause-btn" type="button">Pausa/Reanudar</button>
+        </div>
+        <button id="ceremony-stop-btn" type="button">Detener</button>
+        <div id="ceremony-output" class="ceremony-output"></div>
+      </section>
+
+      <section id="ritual-inspector" class="ritual-panel" aria-live="polite">
+        <p class="ritual-empty">Selecciona un lugar para ver su guia ritual elemental.</p>
+      </section>
+
+      <section class="route-panel" aria-label="Rutas magickas">
+        <h3>Rutas Magickas</h3>
+        <label class="control-label" for="route-type">Tipo de ruta</label>
+        <select id="route-type">
+          <option value="magica">Magicka (elemento + intencion)</option>
+          <option value="nocturna">Nocturna segura</option>
+          <option value="silenciosa">Silenciosa contemplativa</option>
+          <option value="multiobjetivo">Multiobjetivo (potencia + seguridad + silencio + tiempo)</option>
+          <option value="forja_3">Forja progresiva (3 nodos)</option>
+          <option value="forja_5">Forja progresiva (5 nodos)</option>
+          <option value="forja_7">Forja progresiva (7 nodos)</option>
+        </select>
+        <div class="route-actions">
+          <button id="build-route-btn" type="button">Generar Ruta</button>
+          <button id="clear-route-btn" type="button">Limpiar Ruta</button>
+        </div>
+        <div id="route-output" class="route-output"></div>
+      </section>
+
+      <section class="compare-panel" aria-label="Comparador ritual">
+        <h3>Comparador de Lugares</h3>
+        <label class="control-label" for="compare-a">Lugar A</label>
+        <select id="compare-a"></select>
+        <label class="control-label" for="compare-b">Lugar B</label>
+        <select id="compare-b"></select>
+        <button id="compare-btn" type="button">Comparar</button>
+        <div id="compare-output" class="compare-output"></div>
+      </section>
+
+      <ul id="place-list" class="place-list" aria-live="polite"></ul>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

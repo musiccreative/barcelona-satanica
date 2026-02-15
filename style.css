@@ -1,0 +1,721 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f1116;
+  --bg-panel: #171b22;
+  --bg-panel-soft: #202632;
+  --text: #eef3fa;
+  --muted: #9fb0c8;
+  --accent: #e14b56;
+  --accent-soft: rgba(225, 75, 86, 0.18);
+  --border: rgba(159, 176, 200, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #1f2633 0%, var(--bg) 45%);
+  color: var(--text);
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: #8fc8ff;
+}
+
+a:hover {
+  color: #c2e2ff;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(120deg, #141922, #1a2230);
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.3rem;
+  letter-spacing: 0.02em;
+}
+
+.app-header p {
+  margin: 0.3rem 0 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+
+.header-meta {
+  align-self: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+  text-align: right;
+}
+
+.layout {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.9fr) minmax(320px, 1fr);
+}
+
+.map-panel {
+  min-height: 0;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+}
+
+#sidebar {
+  border-left: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--bg-panel) 0%, #11151d 100%);
+  overflow: auto;
+}
+
+.controls {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: grid;
+  gap: 0.45rem;
+  padding: 0.9rem;
+  border-bottom: 1px solid var(--border);
+  background: rgba(23, 27, 34, 0.96);
+  backdrop-filter: blur(3px);
+}
+
+.control-label {
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.56rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-panel-soft);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.place-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ritual-panel {
+  padding: 0.9rem;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(32, 38, 50, 0.78), rgba(20, 25, 35, 0.86));
+}
+
+.context-panel,
+.planetary-panel,
+.prediction-panel,
+.heatmap-panel,
+.gps-panel,
+.astro-panel,
+.compass-panel,
+.ar-panel,
+.ceremony-panel,
+.route-panel,
+.compare-panel {
+  padding: 0.9rem;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(24, 29, 39, 0.86), rgba(14, 18, 26, 0.9));
+}
+
+.context-card p,
+.planetary-panel p,
+.prediction-panel p,
+.heatmap-panel p,
+.gps-panel p,
+.astro-panel p,
+.compass-panel p,
+.ar-panel p,
+.ceremony-panel p,
+.route-panel p,
+.compare-panel p {
+  margin: 0.35rem 0;
+  font-size: 0.83rem;
+  line-height: 1.34;
+}
+
+.planetary-panel h3,
+.prediction-panel h3,
+.heatmap-panel h3,
+.gps-panel h3,
+.astro-panel h3,
+.compass-panel h3,
+.ar-panel h3,
+.ceremony-panel h3,
+.route-panel h3,
+.compare-panel h3 {
+  margin: 0 0 0.45rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #ffd98f;
+}
+
+#gps-clear-btn {
+  margin-top: 0.45rem;
+}
+
+.route-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+button {
+  appearance: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.55rem 0.6rem;
+  background: linear-gradient(180deg, #2a3343, #202736);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.gps-output,
+.astro-output,
+.compass-output,
+.planetary-output,
+.prediction-output,
+.heatmap-output,
+.ar-output,
+.ceremony-output,
+.route-output,
+.compare-output {
+  margin-top: 0.55rem;
+}
+
+.planetary-card,
+.prediction-card,
+.heatmap-card,
+.gps-card,
+.astro-card,
+.compass-card,
+.ar-card,
+.ceremony-card,
+.route-card,
+.compare-card {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.55rem;
+  background: rgba(20, 24, 33, 0.78);
+}
+
+.gps-status {
+  padding: 0.42rem 0.48rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(29, 35, 47, 0.72);
+}
+
+.gps-status--ok {
+  border-color: rgba(85, 213, 147, 0.55);
+  background: rgba(39, 109, 78, 0.26);
+}
+
+.gps-status--warn {
+  border-color: rgba(245, 198, 88, 0.6);
+  background: rgba(120, 92, 32, 0.28);
+}
+
+.gps-status--alert {
+  border-color: rgba(240, 91, 91, 0.65);
+  background: rgba(120, 41, 41, 0.35);
+}
+
+.astro-list {
+  margin: 0.35rem 0;
+  padding-left: 1rem;
+}
+
+.astro-list li {
+  margin: 0.2rem 0;
+  font-size: 0.82rem;
+}
+
+.planetary-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+}
+
+.planetary-table th,
+.planetary-table td {
+  border: 1px solid var(--border);
+  padding: 0.28rem 0.32rem;
+  text-align: left;
+}
+
+.planetary-row--active {
+  background: rgba(92, 146, 191, 0.2);
+}
+
+.heatmap-badge {
+  display: inline-block;
+  padding: 0.17rem 0.44rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(31, 39, 55, 0.78);
+  font-size: 0.73rem;
+}
+
+.compass-shell {
+  display: grid;
+  grid-template-columns: 176px 1fr;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.compass-rose {
+  --heading: 0deg;
+  --target: 0deg;
+  position: relative;
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background:
+    radial-gradient(circle at center, rgba(123, 134, 158, 0.16) 0 24%, rgba(19, 24, 34, 0.7) 25% 100%),
+    conic-gradient(
+      from -90deg,
+      rgba(177, 132, 88, 0.24) 0deg 90deg,
+      rgba(77, 132, 186, 0.24) 90deg 180deg,
+      rgba(199, 86, 70, 0.24) 180deg 270deg,
+      rgba(106, 166, 174, 0.24) 270deg 360deg
+    );
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.compass-needle,
+.compass-target {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: 50% calc(100% - 16px);
+  width: 3px;
+  height: 76px;
+  margin-left: -1.5px;
+  margin-top: -68px;
+  border-radius: 999px;
+}
+
+.compass-needle {
+  background: linear-gradient(180deg, #ffffff 0%, #90d0ff 100%);
+  box-shadow: 0 0 10px rgba(146, 203, 255, 0.42);
+  transform: rotate(var(--heading));
+}
+
+.compass-target {
+  background: linear-gradient(180deg, #f4d06a 0%, #ff8e64 100%);
+  opacity: 0.85;
+  transform: rotate(var(--target));
+}
+
+.compass-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  margin-top: -8px;
+  border-radius: 50%;
+  border: 2px solid rgba(238, 243, 250, 0.8);
+  background: rgba(14, 19, 28, 0.95);
+}
+
+.compass-cardinal {
+  position: absolute;
+  font-size: 0.67rem;
+  color: #c9d4e5;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.compass-cardinal--n {
+  left: 50%;
+  top: 6px;
+  transform: translateX(-50%);
+}
+
+.compass-cardinal--e {
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.compass-cardinal--s {
+  left: 50%;
+  bottom: 6px;
+  transform: translateX(-50%);
+}
+
+.compass-cardinal--w {
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.compass-metrics p {
+  margin: 0.2rem 0;
+}
+
+.compass-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.35rem;
+  margin-top: 0.45rem;
+}
+
+.compass-chip {
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 0.35rem;
+  background: rgba(26, 32, 44, 0.6);
+  font-size: 0.77rem;
+}
+
+.compass-status {
+  margin-top: 0.35rem;
+  padding: 0.4rem 0.48rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(29, 35, 47, 0.72);
+}
+
+.compass-status--ok {
+  border-color: rgba(85, 213, 147, 0.55);
+  background: rgba(39, 109, 78, 0.26);
+}
+
+.compass-status--warn {
+  border-color: rgba(245, 198, 88, 0.6);
+  background: rgba(120, 92, 32, 0.28);
+}
+
+.compass-status--alert {
+  border-color: rgba(240, 91, 91, 0.65);
+  background: rgba(120, 41, 41, 0.35);
+}
+
+.ar-shell {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  overflow: hidden;
+  background: #05070d;
+  aspect-ratio: 16 / 9;
+  margin-top: 0.4rem;
+}
+
+.ar-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ar-overlay {
+  --ar-angle: 0deg;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(7, 10, 18, 0.22), rgba(7, 10, 18, 0.5));
+}
+
+.ar-ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 140px;
+  height: 140px;
+  margin-left: -70px;
+  margin-top: -70px;
+  border: 2px solid rgba(205, 227, 255, 0.78);
+  border-radius: 50%;
+  box-shadow: 0 0 18px rgba(142, 197, 255, 0.25);
+}
+
+.ar-pointer {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 2px;
+  height: 90px;
+  margin-left: -1px;
+  margin-top: -80px;
+  transform-origin: 50% calc(100% - 10px);
+  transform: rotate(var(--ar-angle));
+  background: linear-gradient(180deg, #f5d57a 0%, #ff7f6a 100%);
+}
+
+.ar-hud {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.35rem;
+  font-size: 0.76rem;
+}
+
+.ar-chip {
+  border: 1px solid var(--border);
+  background: rgba(11, 16, 26, 0.8);
+  border-radius: 8px;
+  padding: 0.3rem 0.38rem;
+}
+
+.ceremony-breath {
+  margin-top: 0.35rem;
+  padding: 0.42rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(24, 30, 43, 0.72);
+  font-size: 0.82rem;
+}
+
+.route-pause {
+  display: inline-block;
+  margin-left: 0.35rem;
+  color: #9fb0c8;
+  font-size: 0.76rem;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.45rem 0;
+  font-size: 0.8rem;
+}
+
+.compare-table th,
+.compare-table td {
+  border: 1px solid var(--border);
+  padding: 0.3rem 0.35rem;
+  text-align: left;
+}
+
+.ritual-card h3 {
+  margin: 0;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ffd98f;
+}
+
+.ritual-place {
+  margin: 0.45rem 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.ritual-card p {
+  margin: 0.45rem 0;
+  font-size: 0.84rem;
+  line-height: 1.35;
+}
+
+.ritual-steps {
+  margin: 0.4rem 0;
+  padding-left: 1rem;
+}
+
+.ritual-steps li {
+  margin: 0.2rem 0;
+  font-size: 0.84rem;
+}
+
+.ritual-cierre {
+  color: #f0c5ca;
+}
+
+.ritual-note,
+.ritual-empty {
+  margin: 0.3rem 0 0;
+  font-size: 0.79rem;
+  color: var(--muted);
+}
+
+.place-item {
+  padding: 0.8rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.place-item:hover,
+.place-item.is-active {
+  background: rgba(143, 200, 255, 0.08);
+}
+
+.place-name {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+.place-meta {
+  margin: 0.28rem 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.badges {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  background: var(--bg-panel-soft);
+  border: 1px solid var(--border);
+}
+
+.badge--alta {
+  background: rgba(72, 199, 116, 0.16);
+  border-color: rgba(72, 199, 116, 0.42);
+}
+
+.badge--media {
+  background: rgba(255, 193, 7, 0.16);
+  border-color: rgba(255, 193, 7, 0.38);
+}
+
+.badge--element-tierra {
+  background: rgba(160, 121, 86, 0.2);
+  border-color: rgba(189, 146, 102, 0.5);
+}
+
+.badge--element-agua {
+  background: rgba(67, 145, 208, 0.19);
+  border-color: rgba(67, 145, 208, 0.48);
+}
+
+.badge--element-aire {
+  background: rgba(135, 197, 201, 0.18);
+  border-color: rgba(135, 197, 201, 0.45);
+}
+
+.badge--element-fuego {
+  background: rgba(228, 95, 72, 0.2);
+  border-color: rgba(228, 95, 72, 0.5);
+}
+
+.badge--element-eter {
+  background: rgba(178, 142, 226, 0.2);
+  border-color: rgba(178, 142, 226, 0.48);
+}
+
+.empty-state {
+  padding: 1rem;
+  color: var(--muted);
+}
+
+.popup h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+}
+
+.popup p {
+  margin: 0.36rem 0;
+  font-size: 0.86rem;
+  line-height: 1.36;
+}
+
+.popup h3 {
+  margin: 0.6rem 0 0.3rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.popup ul {
+  margin: 0.25rem 0;
+  padding-left: 1rem;
+}
+
+.popup li {
+  margin: 0.18rem 0;
+  font-size: 0.84rem;
+}
+
+.popup-note {
+  padding: 0.42rem 0.48rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(20, 25, 35, 0.68);
+}
+
+@media (max-width: 980px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: 58vh minmax(40vh, auto);
+  }
+
+  .compass-shell {
+    grid-template-columns: 1fr;
+  }
+
+  #sidebar {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .app-header {
+    flex-direction: column;
+  }
+
+  .header-meta {
+    align-self: flex-start;
+    text-align: left;
+  }
+}

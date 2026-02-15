@@ -1,0 +1,1825 @@
+{
+  "meta": {
+    "version": "3.0.0",
+    "actualizado": "2026-02-14",
+    "criterio_verificacion": "Cada lugar incluye coordenadas dentro de Barcelona y tres fuentes verificables (Wikipedia, Wikidata y geodato).",
+    "licencia": "Fuentes externas enlazadas; revisa terminos de cada proveedor."
+  },
+  "lugares": [
+    {
+      "id": "BCN-001",
+      "nombre": "Alexandra Teatro",
+      "coordenadas": {
+        "lat": 41.393,
+        "lng": 2.16101
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Alexandra Teatro es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Alexandra Teatro",
+          "url": "https://es.wikipedia.org/wiki/Alexandra_Teatro",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Alexandra Teatro",
+          "url": "https://www.wikidata.org/entity/Q19367604",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Alexandra Teatro",
+          "url": "https://www.openstreetmap.org/?mlat=41.393000&mlon=2.161010#map=17/41.393000/2.161010",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-002",
+      "nombre": "Almeria Teatre",
+      "coordenadas": {
+        "lat": 41.4061111,
+        "lng": 2.1615278
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Almeria Teatre es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Almeria Teatre",
+          "url": "https://es.wikipedia.org/wiki/Almeria_Teatre",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Almeria Teatre",
+          "url": "https://www.wikidata.org/entity/Q3957238",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Almeria Teatre",
+          "url": "https://www.openstreetmap.org/?mlat=41.406111&mlon=2.161528#map=17/41.406111/2.161528",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-003",
+      "nombre": "Barcelona-Clot",
+      "coordenadas": {
+        "lat": 41.4187775,
+        "lng": 2.1919661
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_urbano",
+      "resumen": "Barcelona-Clot es un construcción de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Se considera un punto de convergencia simbolica dentro del paisaje historico de Barcelona.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Barcelona-Clot",
+          "url": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Barcelona-Clot_(Sagrera)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Barcelona-Clot",
+          "url": "https://www.wikidata.org/entity/Q17602901",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Barcelona-Clot",
+          "url": "https://www.openstreetmap.org/?mlat=41.418777&mlon=2.191966#map=17/41.418777/2.191966",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-004",
+      "nombre": "Biblioteca Gabriel García Márquez",
+      "coordenadas": {
+        "lat": 41.4172222,
+        "lng": 2.2
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Biblioteca Gabriel García Márquez es un edificio público de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Biblioteca Gabriel García Márquez",
+          "url": "https://es.wikipedia.org/wiki/Biblioteca_Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Biblioteca Gabriel García Márquez",
+          "url": "https://www.wikidata.org/entity/Q112194663",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Biblioteca Gabriel García Márquez",
+          "url": "https://www.openstreetmap.org/?mlat=41.417222&mlon=2.200000#map=17/41.417222/2.200000",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-005",
+      "nombre": "Campo Olímpico de Tiro con Arco (Barcelona)",
+      "coordenadas": {
+        "lat": 41.4273491,
+        "lng": 2.1464886
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_historica",
+      "resumen": "Campo Olímpico de Tiro con Arco (Barcelona) es un edificio de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su geometria y estratos historicos favorecen una lectura esoterica vinculada al poder y la forma.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Campo Olímpico de Tiro con Arco (Barcelona)",
+          "url": "https://es.wikipedia.org/wiki/Campo_Ol%C3%ADmpico_de_Tiro_con_Arco_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Campo Olímpico de Tiro con Arco (Barcelona)",
+          "url": "https://www.wikidata.org/entity/Q5027478",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Campo Olímpico de Tiro con Arco (Barcelona)",
+          "url": "https://www.openstreetmap.org/?mlat=41.427349&mlon=2.146489#map=17/41.427349/2.146489",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-006",
+      "nombre": "Casa del Agua (Barcelona)",
+      "coordenadas": {
+        "lat": 41.4536111,
+        "lng": 2.1875
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_historica",
+      "resumen": "Casa del Agua (Barcelona) es un edificio de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su geometria y estratos historicos favorecen una lectura esoterica vinculada al poder y la forma.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Casa del Agua (Barcelona)",
+          "url": "https://es.wikipedia.org/wiki/Casa_del_Agua_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Casa del Agua (Barcelona)",
+          "url": "https://www.wikidata.org/entity/Q19887796",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Casa del Agua (Barcelona)",
+          "url": "https://www.openstreetmap.org/?mlat=41.453611&mlon=2.187500#map=17/41.453611/2.187500",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-007",
+      "nombre": "Castillo del Campo de la Bota",
+      "coordenadas": {
+        "lat": 41.4107,
+        "lng": 2.22061
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_historica",
+      "resumen": "Castillo del Campo de la Bota es un castillo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su geometria y estratos historicos favorecen una lectura esoterica vinculada al poder y la forma.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Castillo del Campo de la Bota",
+          "url": "https://es.wikipedia.org/wiki/Castillo_del_Campo_de_la_Bota",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Castillo del Campo de la Bota",
+          "url": "https://www.wikidata.org/entity/Q8342658",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Castillo del Campo de la Bota",
+          "url": "https://www.openstreetmap.org/?mlat=41.410700&mlon=2.220610#map=17/41.410700/2.220610",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-008",
+      "nombre": "cementerio de Montjuic",
+      "coordenadas": {
+        "lat": 41.3521278,
+        "lng": 2.1536278
+      },
+      "zona": "Barcelona",
+      "categoria": "memoria_funeraria",
+      "resumen": "cementerio de Montjuic es un cementerio de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Se interpreta como nodo de memoria, duelo y continuidad simbolica en la ciudad.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - cementerio de Montjuic",
+          "url": "https://es.wikipedia.org/wiki/Cementerio_de_Montjuic",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - cementerio de Montjuic",
+          "url": "https://www.wikidata.org/entity/Q126453",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - cementerio de Montjuic",
+          "url": "https://www.openstreetmap.org/?mlat=41.352128&mlon=2.153628#map=17/41.352128/2.153628",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-009",
+      "nombre": "cementerio de Pueblo Nuevo",
+      "coordenadas": {
+        "lat": 41.395,
+        "lng": 2.2011111
+      },
+      "zona": "Barcelona",
+      "categoria": "memoria_funeraria",
+      "resumen": "cementerio de Pueblo Nuevo es un cementerio de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Se interpreta como nodo de memoria, duelo y continuidad simbolica en la ciudad.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - cementerio de Pueblo Nuevo",
+          "url": "https://es.wikipedia.org/wiki/Cementerio_de_Pueblo_Nuevo",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - cementerio de Pueblo Nuevo",
+          "url": "https://www.wikidata.org/entity/Q5668717",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - cementerio de Pueblo Nuevo",
+          "url": "https://www.openstreetmap.org/?mlat=41.395000&mlon=2.201111#map=17/41.395000/2.201111",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-010",
+      "nombre": "Centre de Documentació i Museu de les Arts Escèniques",
+      "coordenadas": {
+        "lat": 41.3711972,
+        "lng": 2.15775
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Centre de Documentació i Museu de les Arts Escèniques es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Centre de Documentació i Museu de les Arts Escèniques",
+          "url": "https://es.wikipedia.org/wiki/Centro_de_Documentaci%C3%B3n_y_Museo_de_las_Artes_Esc%C3%A9nicas_del_Instituto_del_Teatro",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Centre de Documentació i Museu de les Arts Escèniques",
+          "url": "https://www.wikidata.org/entity/Q634421",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Centre de Documentació i Museu de les Arts Escèniques",
+          "url": "https://www.openstreetmap.org/?mlat=41.371197&mlon=2.157750#map=17/41.371197/2.157750",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-011",
+      "nombre": "Colección de Carrozas Fúnebres",
+      "coordenadas": {
+        "lat": 41.3521278,
+        "lng": 2.1536278
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Colección de Carrozas Fúnebres es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Colección de Carrozas Fúnebres",
+          "url": "https://es.wikipedia.org/wiki/Colecci%C3%B3n_de_Carrozas_F%C3%BAnebres",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Colección de Carrozas Fúnebres",
+          "url": "https://www.wikidata.org/entity/Q26805734",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Colección de Carrozas Fúnebres",
+          "url": "https://www.openstreetmap.org/?mlat=41.352128&mlon=2.153628#map=17/41.352128/2.153628",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-012",
+      "nombre": "Estación de Vallvidrera-Superior",
+      "coordenadas": {
+        "lat": 41.414194,
+        "lng": 2.105641
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_historica",
+      "resumen": "Estación de Vallvidrera-Superior es un edificio de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su geometria y estratos historicos favorecen una lectura esoterica vinculada al poder y la forma.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Estación de Vallvidrera-Superior",
+          "url": "https://es.wikipedia.org/wiki/Estaci%C3%B3n_de_Vallvidrera-Superior",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Estación de Vallvidrera-Superior",
+          "url": "https://www.wikidata.org/entity/Q8842173",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Estación de Vallvidrera-Superior",
+          "url": "https://www.openstreetmap.org/?mlat=41.414194&mlon=2.105641#map=17/41.414194/2.105641",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-013",
+      "nombre": "Gabinete de las Artes Gráficas",
+      "coordenadas": {
+        "lat": 41.3883889,
+        "lng": 2.1170278
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Gabinete de las Artes Gráficas es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Gabinete de las Artes Gráficas",
+          "url": "https://es.wikipedia.org/wiki/Gabinete_de_las_Artes_Gr%C3%A1ficas",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Gabinete de las Artes Gráficas",
+          "url": "https://www.wikidata.org/entity/Q284916",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Gabinete de las Artes Gráficas",
+          "url": "https://www.openstreetmap.org/?mlat=41.388389&mlon=2.117028#map=17/41.388389/2.117028",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-014",
+      "nombre": "Hash Marihuana & Hemp Museum",
+      "coordenadas": {
+        "lat": 41.3808013,
+        "lng": 2.1801337
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Hash Marihuana & Hemp Museum es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Hash Marihuana & Hemp Museum",
+          "url": "https://es.wikipedia.org/wiki/Hemp_Museum_Gallery_de_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Hash Marihuana & Hemp Museum",
+          "url": "https://www.wikidata.org/entity/Q11682430",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Hash Marihuana & Hemp Museum",
+          "url": "https://www.openstreetmap.org/?mlat=41.380801&mlon=2.180134#map=17/41.380801/2.180134",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-015",
+      "nombre": "Homenaje a Picasso (Antoni Tàpies)",
+      "coordenadas": {
+        "lat": 41.38662,
+        "lng": 2.18482
+      },
+      "zona": "Barcelona",
+      "categoria": "monumento_simbolico",
+      "resumen": "Homenaje a Picasso (Antoni Tàpies) es un monumento de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Opera como marcador de significados colectivos y simbolos de larga duracion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Homenaje a Picasso (Antoni Tàpies)",
+          "url": "https://es.wikipedia.org/wiki/Homenaje_a_Picasso_(Antoni_T%C3%A0pies)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Homenaje a Picasso (Antoni Tàpies)",
+          "url": "https://www.wikidata.org/entity/Q18696664",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Homenaje a Picasso (Antoni Tàpies)",
+          "url": "https://www.openstreetmap.org/?mlat=41.386620&mlon=2.184820#map=17/41.386620/2.184820",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-016",
+      "nombre": "iglesia de Nuestra Señora del Coll",
+      "coordenadas": {
+        "lat": 41.4200833,
+        "lng": 2.1515278
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_religiosa",
+      "resumen": "iglesia de Nuestra Señora del Coll es un iglesia de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su iconografia y uso historico del espacio sagrado permiten una lectura simbolica ritual.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - iglesia de Nuestra Señora del Coll",
+          "url": "https://es.wikipedia.org/wiki/Iglesia_de_Nuestra_Se%C3%B1ora_del_Coll_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - iglesia de Nuestra Señora del Coll",
+          "url": "https://www.wikidata.org/entity/Q9006927",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - iglesia de Nuestra Señora del Coll",
+          "url": "https://www.openstreetmap.org/?mlat=41.420083&mlon=2.151528#map=17/41.420083/2.151528",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-017",
+      "nombre": "Iglesia de San Carlos Borromeo (Barcelona)",
+      "coordenadas": {
+        "lat": 41.4069833,
+        "lng": 2.1623917
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_religiosa",
+      "resumen": "Iglesia de San Carlos Borromeo (Barcelona) es un iglesia de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su iconografia y uso historico del espacio sagrado permiten una lectura simbolica ritual.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Iglesia de San Carlos Borromeo (Barcelona)",
+          "url": "https://es.wikipedia.org/wiki/Parroquia_de_San_Carlos_Borromeo_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Iglesia de San Carlos Borromeo (Barcelona)",
+          "url": "https://www.wikidata.org/entity/Q6063699",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Iglesia de San Carlos Borromeo (Barcelona)",
+          "url": "https://www.openstreetmap.org/?mlat=41.406983&mlon=2.162392#map=17/41.406983/2.162392",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-018",
+      "nombre": "iglesia de San Miguel del Puerto",
+      "coordenadas": {
+        "lat": 41.3797,
+        "lng": 2.18833
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_religiosa",
+      "resumen": "iglesia de San Miguel del Puerto es un iglesia de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su iconografia y uso historico del espacio sagrado permiten una lectura simbolica ritual.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - iglesia de San Miguel del Puerto",
+          "url": "https://es.wikipedia.org/wiki/Iglesia_de_San_Miguel_del_Puerto",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - iglesia de San Miguel del Puerto",
+          "url": "https://www.wikidata.org/entity/Q17301260",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - iglesia de San Miguel del Puerto",
+          "url": "https://www.openstreetmap.org/?mlat=41.379700&mlon=2.188330#map=17/41.379700/2.188330",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-019",
+      "nombre": "Monumento a los caídos",
+      "coordenadas": {
+        "lat": 41.3633333,
+        "lng": 2.1661111
+      },
+      "zona": "Barcelona",
+      "categoria": "monumento_simbolico",
+      "resumen": "Monumento a los caídos es un monumento de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Opera como marcador de significados colectivos y simbolos de larga duracion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Monumento a los caídos",
+          "url": "https://es.wikipedia.org/wiki/Monumento_a_los_ca%C3%ADdos_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Monumento a los caídos",
+          "url": "https://www.wikidata.org/entity/Q20976281",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Monumento a los caídos",
+          "url": "https://www.openstreetmap.org/?mlat=41.363333&mlon=2.166111#map=17/41.363333/2.166111",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-020",
+      "nombre": "Museo de Autómatas del Tibidabo",
+      "coordenadas": {
+        "lat": 41.4221682,
+        "lng": 2.120073
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo de Autómatas del Tibidabo es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo de Autómatas del Tibidabo",
+          "url": "https://es.wikipedia.org/wiki/Museo_de_Aut%C3%B3matas_del_Tibidabo",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo de Autómatas del Tibidabo",
+          "url": "https://www.wikidata.org/entity/Q110408322",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo de Autómatas del Tibidabo",
+          "url": "https://www.openstreetmap.org/?mlat=41.422168&mlon=2.120073#map=17/41.422168/2.120073",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-021",
+      "nombre": "Museo de Cerámica de Barcelona",
+      "coordenadas": {
+        "lat": 41.3883889,
+        "lng": 2.1170306
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo de Cerámica de Barcelona es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo de Cerámica de Barcelona",
+          "url": "https://es.wikipedia.org/wiki/Museo_de_Cer%C3%A1mica_de_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo de Cerámica de Barcelona",
+          "url": "https://www.wikidata.org/entity/Q11694564",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo de Cerámica de Barcelona",
+          "url": "https://www.openstreetmap.org/?mlat=41.388389&mlon=2.117031#map=17/41.388389/2.117031",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-022",
+      "nombre": "Museo de Ideas e Inventos",
+      "coordenadas": {
+        "lat": 41.3822167,
+        "lng": 2.1780833
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo de Ideas e Inventos es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo de Ideas e Inventos",
+          "url": "https://es.wikipedia.org/wiki/Museo_de_Ideas_e_Inventos_de_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo de Ideas e Inventos",
+          "url": "https://www.wikidata.org/entity/Q11938066",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo de Ideas e Inventos",
+          "url": "https://www.openstreetmap.org/?mlat=41.382217&mlon=2.178083#map=17/41.382217/2.178083",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-023",
+      "nombre": "Museo de la Catedral de Barcelona",
+      "coordenadas": {
+        "lat": 41.3838889,
+        "lng": 2.1763889
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_religiosa",
+      "resumen": "Museo de la Catedral de Barcelona es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su iconografia y uso historico del espacio sagrado permiten una lectura simbolica ritual.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo de la Catedral de Barcelona",
+          "url": "https://es.wikipedia.org/wiki/Museo_de_la_Catedral_de_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo de la Catedral de Barcelona",
+          "url": "https://www.wikidata.org/entity/Q6034189",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo de la Catedral de Barcelona",
+          "url": "https://www.openstreetmap.org/?mlat=41.383889&mlon=2.176389#map=17/41.383889/2.176389",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-024",
+      "nombre": "Museo de las Artes Decorativas de Barcelona",
+      "coordenadas": {
+        "lat": 41.3883889,
+        "lng": 2.1170278
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo de las Artes Decorativas de Barcelona es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo de las Artes Decorativas de Barcelona",
+          "url": "https://es.wikipedia.org/wiki/Museo_de_las_Artes_Decorativas_de_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo de las Artes Decorativas de Barcelona",
+          "url": "https://www.wikidata.org/entity/Q3821701",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo de las Artes Decorativas de Barcelona",
+          "url": "https://www.openstreetmap.org/?mlat=41.388389&mlon=2.117028#map=17/41.388389/2.117028",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-025",
+      "nombre": "Museo del Alcantarillado",
+      "coordenadas": {
+        "lat": 41.3986611,
+        "lng": 2.1703667
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo del Alcantarillado es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo del Alcantarillado",
+          "url": "https://es.wikipedia.org/wiki/Museo_del_Alcantarillado",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo del Alcantarillado",
+          "url": "https://www.wikidata.org/entity/Q11938091",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo del Alcantarillado",
+          "url": "https://www.openstreetmap.org/?mlat=41.398661&mlon=2.170367#map=17/41.398661/2.170367",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-026",
+      "nombre": "Museo del Calzado de Barcelona",
+      "coordenadas": {
+        "lat": 41.383459,
+        "lng": 2.175205
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo del Calzado de Barcelona es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo del Calzado de Barcelona",
+          "url": "https://es.wikipedia.org/wiki/Museo_del_Calzado_de_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo del Calzado de Barcelona",
+          "url": "https://www.wikidata.org/entity/Q6034520",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo del Calzado de Barcelona",
+          "url": "https://www.openstreetmap.org/?mlat=41.383459&mlon=2.175205#map=17/41.383459/2.175205",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-027",
+      "nombre": "Museo del Chocolate",
+      "coordenadas": {
+        "lat": 41.387056,
+        "lng": 2.181818
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo del Chocolate es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo del Chocolate",
+          "url": "https://es.wikipedia.org/wiki/Museo_del_Chocolate_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo del Chocolate",
+          "url": "https://www.wikidata.org/entity/Q2890127",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo del Chocolate",
+          "url": "https://www.openstreetmap.org/?mlat=41.387056&mlon=2.181818#map=17/41.387056/2.181818",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-028",
+      "nombre": "Museo del Fútbol Club Barcelona",
+      "coordenadas": {
+        "lat": 41.38039,
+        "lng": 2.1206365
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo del Fútbol Club Barcelona es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo del Fútbol Club Barcelona",
+          "url": "https://es.wikipedia.org/wiki/Museo_del_F%C3%BAtbol_Club_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo del Fútbol Club Barcelona",
+          "url": "https://www.wikidata.org/entity/Q616238",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo del Fútbol Club Barcelona",
+          "url": "https://www.openstreetmap.org/?mlat=41.380390&mlon=2.120636#map=17/41.380390/2.120636",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-029",
+      "nombre": "Museo del Mamut",
+      "coordenadas": {
+        "lat": 41.3856667,
+        "lng": 2.1801389
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo del Mamut es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo del Mamut",
+          "url": "https://es.wikipedia.org/wiki/Museo_del_Mamut",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo del Mamut",
+          "url": "https://www.wikidata.org/entity/Q17043321",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo del Mamut",
+          "url": "https://www.openstreetmap.org/?mlat=41.385667&mlon=2.180139#map=17/41.385667/2.180139",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-030",
+      "nombre": "Museo Etnológico y de Culturas del Mundo",
+      "coordenadas": {
+        "lat": 41.3689,
+        "lng": 2.15583
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo Etnológico y de Culturas del Mundo es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo Etnológico y de Culturas del Mundo",
+          "url": "https://es.wikipedia.org/wiki/Museo_Etnol%C3%B3gico_y_de_Culturas_del_Mundo",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo Etnológico y de Culturas del Mundo",
+          "url": "https://www.wikidata.org/entity/Q9046827",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo Etnológico y de Culturas del Mundo",
+          "url": "https://www.openstreetmap.org/?mlat=41.368900&mlon=2.155830#map=17/41.368900/2.155830",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-031",
+      "nombre": "Museo Fran Daurel",
+      "coordenadas": {
+        "lat": 41.3688889,
+        "lng": 2.1469444
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo Fran Daurel es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo Fran Daurel",
+          "url": "https://es.wikipedia.org/wiki/Museo_Fran_Daurel",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo Fran Daurel",
+          "url": "https://www.wikidata.org/entity/Q20949793",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo Fran Daurel",
+          "url": "https://www.openstreetmap.org/?mlat=41.368889&mlon=2.146944#map=17/41.368889/2.146944",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-032",
+      "nombre": "Museo Frederic Marès",
+      "coordenadas": {
+        "lat": 41.3844,
+        "lng": 2.17667
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo Frederic Marès es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo Frederic Marès",
+          "url": "https://es.wikipedia.org/wiki/Museo_Frederic_Mar%C3%A8s",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo Frederic Marès",
+          "url": "https://www.wikidata.org/entity/Q1630272",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo Frederic Marès",
+          "url": "https://www.openstreetmap.org/?mlat=41.384400&mlon=2.176670#map=17/41.384400/2.176670",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-033",
+      "nombre": "Museo Municipal de Bellas Artes de Barcelona",
+      "coordenadas": {
+        "lat": 41.388735,
+        "lng": 2.182588
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo Municipal de Bellas Artes de Barcelona es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo Municipal de Bellas Artes de Barcelona",
+          "url": "https://es.wikipedia.org/wiki/Museo_Municipal_de_Bellas_Artes_de_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo Municipal de Bellas Artes de Barcelona",
+          "url": "https://www.wikidata.org/entity/Q9046873",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo Municipal de Bellas Artes de Barcelona",
+          "url": "https://www.openstreetmap.org/?mlat=41.388735&mlon=2.182588#map=17/41.388735/2.182588",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-034",
+      "nombre": "Museo Textil y de la Indumentaria",
+      "coordenadas": {
+        "lat": 41.3850583,
+        "lng": 2.1808861
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_cultural",
+      "resumen": "Museo Textil y de la Indumentaria es un museo de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Concentra capas de conocimiento y representa un punto de transmision de imaginarios simbolicos.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Museo Textil y de la Indumentaria",
+          "url": "https://es.wikipedia.org/wiki/Museo_Textil_y_de_la_Indumentaria",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Museo Textil y de la Indumentaria",
+          "url": "https://www.wikidata.org/entity/Q4890779",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Museo Textil y de la Indumentaria",
+          "url": "https://www.openstreetmap.org/?mlat=41.385058&mlon=2.180886#map=17/41.385058/2.180886",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-035",
+      "nombre": "Palacio de la Química",
+      "coordenadas": {
+        "lat": 41.367589,
+        "lng": 2.147211
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_historica",
+      "resumen": "Palacio de la Química es un edificio de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su geometria y estratos historicos favorecen una lectura esoterica vinculada al poder y la forma.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Palacio de la Química",
+          "url": "https://es.wikipedia.org/wiki/Palacio_de_la_Qu%C3%ADmica",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Palacio de la Química",
+          "url": "https://www.wikidata.org/entity/Q78791053",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Palacio de la Química",
+          "url": "https://www.openstreetmap.org/?mlat=41.367589&mlon=2.147211#map=17/41.367589/2.147211",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-036",
+      "nombre": "Piscina Sant Jordi",
+      "coordenadas": {
+        "lat": 41.388479,
+        "lng": 2.146893
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_historica",
+      "resumen": "Piscina Sant Jordi es un edificio público de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su geometria y estratos historicos favorecen una lectura esoterica vinculada al poder y la forma.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Piscina Sant Jordi",
+          "url": "https://es.wikipedia.org/wiki/Piscina_Sant_Jordi",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Piscina Sant Jordi",
+          "url": "https://www.wikidata.org/entity/Q25424860",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Piscina Sant Jordi",
+          "url": "https://www.openstreetmap.org/?mlat=41.388479&mlon=2.146893#map=17/41.388479/2.146893",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-037",
+      "nombre": "Plaza de Lesseps",
+      "coordenadas": {
+        "lat": 41.4069834,
+        "lng": 2.1502461
+      },
+      "zona": "Barcelona",
+      "categoria": "plaza_historica",
+      "resumen": "Plaza de Lesseps es un plaza de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Funciona como punto liminal entre trazado urbano, memoria colectiva y ritualidad civica.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Plaza de Lesseps",
+          "url": "https://es.wikipedia.org/wiki/Plaza_de_Lesseps",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Plaza de Lesseps",
+          "url": "https://www.wikidata.org/entity/Q2613403",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Plaza de Lesseps",
+          "url": "https://www.openstreetmap.org/?mlat=41.406983&mlon=2.150246#map=17/41.406983/2.150246",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-038",
+      "nombre": "Plaza de San Cristóbal",
+      "coordenadas": {
+        "lat": 41.35904,
+        "lng": 2.13681
+      },
+      "zona": "Barcelona",
+      "categoria": "plaza_historica",
+      "resumen": "Plaza de San Cristóbal es un plaza de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Funciona como punto liminal entre trazado urbano, memoria colectiva y ritualidad civica.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Plaza de San Cristóbal",
+          "url": "https://es.wikipedia.org/wiki/Plaza_de_San_Crist%C3%B3bal_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Plaza de San Cristóbal",
+          "url": "https://www.wikidata.org/entity/Q21480563",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Plaza de San Cristóbal",
+          "url": "https://www.openstreetmap.org/?mlat=41.359040&mlon=2.136810#map=17/41.359040/2.136810",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-039",
+      "nombre": "Plaza del Centro",
+      "coordenadas": {
+        "lat": 41.381851,
+        "lng": 2.135934
+      },
+      "zona": "Barcelona",
+      "categoria": "plaza_historica",
+      "resumen": "Plaza del Centro es un plaza de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Funciona como punto liminal entre trazado urbano, memoria colectiva y ritualidad civica.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Plaza del Centro",
+          "url": "https://es.wikipedia.org/wiki/Plaza_del_Centro",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Plaza del Centro",
+          "url": "https://www.wikidata.org/entity/Q6080408",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Plaza del Centro",
+          "url": "https://www.openstreetmap.org/?mlat=41.381851&mlon=2.135934#map=17/41.381851/2.135934",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-040",
+      "nombre": "Plazuela de Manuel Ribé",
+      "coordenadas": {
+        "lat": 41.3826861,
+        "lng": 2.1754306
+      },
+      "zona": "Barcelona",
+      "categoria": "plaza_historica",
+      "resumen": "Plazuela de Manuel Ribé es un plaza de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Funciona como punto liminal entre trazado urbano, memoria colectiva y ritualidad civica.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Plazuela de Manuel Ribé",
+          "url": "https://es.wikipedia.org/wiki/Plazuela_de_Manuel_Rib%C3%A9",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Plazuela de Manuel Ribé",
+          "url": "https://www.wikidata.org/entity/Q21604344",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Plazuela de Manuel Ribé",
+          "url": "https://www.openstreetmap.org/?mlat=41.382686&mlon=2.175431#map=17/41.382686/2.175431",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-041",
+      "nombre": "Sala Flyhard",
+      "coordenadas": {
+        "lat": 41.3717838,
+        "lng": 2.1407222
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Sala Flyhard es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Sala Flyhard",
+          "url": "https://es.wikipedia.org/wiki/Sala_Flyhard",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Sala Flyhard",
+          "url": "https://www.wikidata.org/entity/Q104551147",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Sala Flyhard",
+          "url": "https://www.openstreetmap.org/?mlat=41.371784&mlon=2.140722#map=17/41.371784/2.140722",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-042",
+      "nombre": "Sala Hiroshima",
+      "coordenadas": {
+        "lat": 41.3739167,
+        "lng": 2.1695556
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Sala Hiroshima es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Sala Hiroshima",
+          "url": "https://es.wikipedia.org/wiki/Sala_Hiroshima",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Sala Hiroshima",
+          "url": "https://www.wikidata.org/entity/Q23069680",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Sala Hiroshima",
+          "url": "https://www.openstreetmap.org/?mlat=41.373917&mlon=2.169556#map=17/41.373917/2.169556",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-043",
+      "nombre": "San Jorge",
+      "coordenadas": {
+        "lat": 41.3670806,
+        "lng": 2.1437444
+      },
+      "zona": "Barcelona",
+      "categoria": "monumento_simbolico",
+      "resumen": "San Jorge es un monumento de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Opera como marcador de significados colectivos y simbolos de larga duracion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - San Jorge",
+          "url": "https://es.wikipedia.org/wiki/San_Jorge_(Llimona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - San Jorge",
+          "url": "https://www.wikidata.org/entity/Q26836489",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - San Jorge",
+          "url": "https://www.openstreetmap.org/?mlat=41.367081&mlon=2.143744#map=17/41.367081/2.143744",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-044",
+      "nombre": "Santuario de Santa Gema",
+      "coordenadas": {
+        "lat": 41.389719,
+        "lng": 2.125972
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_religiosa",
+      "resumen": "Santuario de Santa Gema es un iglesia de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su iconografia y uso historico del espacio sagrado permiten una lectura simbolica ritual.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Santuario de Santa Gema",
+          "url": "https://es.wikipedia.org/wiki/Santuario_de_Santa_Gema_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Santuario de Santa Gema",
+          "url": "https://www.wikidata.org/entity/Q20745397",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Santuario de Santa Gema",
+          "url": "https://www.openstreetmap.org/?mlat=41.389719&mlon=2.125972#map=17/41.389719/2.125972",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-045",
+      "nombre": "Saturno Park",
+      "coordenadas": {
+        "lat": 41.3876806,
+        "lng": 2.1880917
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_historica",
+      "resumen": "Saturno Park es un edificio de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su geometria y estratos historicos favorecen una lectura esoterica vinculada al poder y la forma.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Saturno Park",
+          "url": "https://es.wikipedia.org/wiki/Saturno_Park",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Saturno Park",
+          "url": "https://www.wikidata.org/entity/Q11947853",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Saturno Park",
+          "url": "https://www.openstreetmap.org/?mlat=41.387681&mlon=2.188092#map=17/41.387681/2.188092",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-046",
+      "nombre": "Teatreneu",
+      "coordenadas": {
+        "lat": 41.40321,
+        "lng": 2.1586
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatreneu es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatreneu",
+          "url": "https://es.wikipedia.org/wiki/Teatreneu",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatreneu",
+          "url": "https://www.wikidata.org/entity/Q18008300",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatreneu",
+          "url": "https://www.openstreetmap.org/?mlat=41.403210&mlon=2.158600#map=17/41.403210/2.158600",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-047",
+      "nombre": "Teatro Apolo",
+      "coordenadas": {
+        "lat": 41.3750639,
+        "lng": 2.1706722
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatro Apolo es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro Apolo",
+          "url": "https://es.wikipedia.org/wiki/Teatro_Apolo_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro Apolo",
+          "url": "https://www.wikidata.org/entity/Q1780066",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro Apolo",
+          "url": "https://www.openstreetmap.org/?mlat=41.375064&mlon=2.170672#map=17/41.375064/2.170672",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-048",
+      "nombre": "Teatro CAPSA",
+      "coordenadas": {
+        "lat": 41.393531,
+        "lng": 2.166328
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatro CAPSA es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro CAPSA",
+          "url": "https://es.wikipedia.org/wiki/Teatro_CAPSA",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro CAPSA",
+          "url": "https://www.wikidata.org/entity/Q6139621",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro CAPSA",
+          "url": "https://www.openstreetmap.org/?mlat=41.393531&mlon=2.166328#map=17/41.393531/2.166328",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-049",
+      "nombre": "Teatro Condal",
+      "coordenadas": {
+        "lat": 41.3748167,
+        "lng": 2.1646889
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatro Condal es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro Condal",
+          "url": "https://es.wikipedia.org/wiki/Teatro_Condal",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro Condal",
+          "url": "https://www.wikidata.org/entity/Q965351",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro Condal",
+          "url": "https://www.openstreetmap.org/?mlat=41.374817&mlon=2.164689#map=17/41.374817/2.164689",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-050",
+      "nombre": "Teatro de los Campos Elíseos",
+      "coordenadas": {
+        "lat": 41.395,
+        "lng": 2.1639694
+      },
+      "zona": "Barcelona",
+      "categoria": "arquitectura_historica",
+      "resumen": "Teatro de los Campos Elíseos es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "Su geometria y estratos historicos favorecen una lectura esoterica vinculada al poder y la forma.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro de los Campos Elíseos",
+          "url": "https://es.wikipedia.org/wiki/Teatro_de_los_Campos_El%C3%ADseos_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro de los Campos Elíseos",
+          "url": "https://www.wikidata.org/entity/Q17152412",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro de los Campos Elíseos",
+          "url": "https://www.openstreetmap.org/?mlat=41.395000&mlon=2.163969#map=17/41.395000/2.163969",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-051",
+      "nombre": "Teatro Eldorado",
+      "coordenadas": {
+        "lat": 41.3866667,
+        "lng": 2.1691667
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatro Eldorado es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro Eldorado",
+          "url": "https://es.wikipedia.org/wiki/Teatro_Eldorado_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro Eldorado",
+          "url": "https://www.wikidata.org/entity/Q11704263",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro Eldorado",
+          "url": "https://www.openstreetmap.org/?mlat=41.386667&mlon=2.169167#map=17/41.386667/2.169167",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-052",
+      "nombre": "Teatro España",
+      "coordenadas": {
+        "lat": 41.3752778,
+        "lng": 2.1503056
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatro España es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro España",
+          "url": "https://es.wikipedia.org/wiki/Teatro_Espa%C3%B1a_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro España",
+          "url": "https://www.wikidata.org/entity/Q11951006",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro España",
+          "url": "https://www.openstreetmap.org/?mlat=41.375278&mlon=2.150306#map=17/41.375278/2.150306",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-053",
+      "nombre": "Teatro Gaudí Barcelona",
+      "coordenadas": {
+        "lat": 41.4075694,
+        "lng": 2.1697028
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatro Gaudí Barcelona es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro Gaudí Barcelona",
+          "url": "https://es.wikipedia.org/wiki/Teatro_Gaud%C3%AD_de_Barcelona",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro Gaudí Barcelona",
+          "url": "https://www.wikidata.org/entity/Q11951007",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro Gaudí Barcelona",
+          "url": "https://www.openstreetmap.org/?mlat=41.407569&mlon=2.169703#map=17/41.407569/2.169703",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-054",
+      "nombre": "Teatro Talía",
+      "coordenadas": {
+        "lat": 41.3752,
+        "lng": 2.16504
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatro Talía es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro Talía",
+          "url": "https://es.wikipedia.org/wiki/Teatro_Tal%C3%ADa_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro Talía",
+          "url": "https://www.wikidata.org/entity/Q18008273",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro Talía",
+          "url": "https://www.openstreetmap.org/?mlat=41.375200&mlon=2.165040#map=17/41.375200/2.165040",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    },
+    {
+      "id": "BCN-055",
+      "nombre": "Teatro Victoria",
+      "coordenadas": {
+        "lat": 41.374806,
+        "lng": 2.168778
+      },
+      "zona": "Barcelona",
+      "categoria": "patrimonio_escenico",
+      "resumen": "Teatro Victoria es un teatro de Barcelona con geolocalizacion y documentacion publica verificable.",
+      "lectura_esoterica": "El espacio escenico se puede leer como dispositivo ritual de representacion y transformacion.",
+      "nivel_verificacion": "media",
+      "fuentes": [
+        {
+          "tipo": "wikipedia",
+          "titulo": "Wikipedia - Teatro Victoria",
+          "url": "https://es.wikipedia.org/wiki/Teatro_Victoria_(Barcelona)",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "wikidata",
+          "titulo": "Wikidata - Teatro Victoria",
+          "url": "https://www.wikidata.org/entity/Q9082199",
+          "fecha_consulta": "2026-02-14"
+        },
+        {
+          "tipo": "geodato",
+          "titulo": "OpenStreetMap - Teatro Victoria",
+          "url": "https://www.openstreetmap.org/?mlat=41.374806&mlon=2.168778#map=17/41.374806/2.168778",
+          "fecha_consulta": "2026-02-14"
+        }
+      ]
+    }
+  ]
+}
